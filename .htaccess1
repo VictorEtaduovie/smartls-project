@@ -1,0 +1,453 @@
+RewriteEngine On
+
+
+RewriteRule ^about\.php$ - [L]
+RewriteRule ^air-freight\.php$ - [L]
+RewriteRule ^index\.php$ - [L]
+RewriteRule ^kaizen-article\.php$ - [L]
+RewriteRule ^kaizen\.php$ - [L]
+RewriteRule ^land-freight\.php$ - [L]
+RewriteRule ^portfolio-case\.php$ - [L]
+RewriteRule ^portfolio\.php$ - [L]
+RewriteRule ^sea-freight\.php$ - [L]
+RewriteRule ^services\.php$ - [L]
+RewriteRule ^smart-quote\.php$ - [L]
+RewriteRule ^smart-track\.php$ - [L]
+RewriteRule ^smart2\.php$ - [L]
+
+# API & config root files
+RewriteRule ^api/create_public\.php$ - [L]
+RewriteRule ^api/config/db\.php$ - [L]
+RewriteRule ^api/contact/submit_contact\.php$ - [L]
+RewriteRule ^api/partner/submit_partnership\.php$ - [L]
+RewriteRule ^api/public/contact-enquiry\.php$ - [L]
+RewriteRule ^api/public/quote-request\.php$ - [L]
+RewriteRule ^api/public_track/get\.php$ - [L]
+RewriteRule ^api/public_track/MilestoneCalculator\.php$ - [L]
+RewriteRule ^config/constants\.php$ - [L]
+
+# Partials (root-level includes)
+RewriteRule ^partials/footer\.php$ - [L]
+RewriteRule ^partials/header\.php$ - [L]
+
+# smartls folder files (if present)
+RewriteRule ^smartls/about\.php$ - [L]
+RewriteRule ^smartls/air-freight\.php$ - [L]
+RewriteRule ^smartls/index\.php$ - [L]
+RewriteRule ^smartls/kaizen-article\.php$ - [L]
+RewriteRule ^smartls/kaizen\.php$ - [L]
+RewriteRule ^smartls/land-freight\.php$ - [L]
+RewriteRule ^smartls/portfolio-case\.php$ - [L]
+RewriteRule ^smartls/portfolio\.php$ - [L]
+RewriteRule ^smartls/sea-freight\.php$ - [L]
+RewriteRule ^smartls/services\.php$ - [L]
+RewriteRule ^smartls/smart-quote\.php$ - [L]
+RewriteRule ^smartls/smart-track\.php$ - [L]
+RewriteRule ^smartls/smart2\.php$ - [L]
+RewriteRule ^smartls/partials/footer\.php$ - [L]
+RewriteRule ^smartls/partials/header\.php$ - [L]
+
+# administration top-level files
+RewriteRule ^administration/activate\.php$ - [L]
+RewriteRule ^administration/add-admin\.php$ - [L]
+RewriteRule ^administration/forgot-password\.php$ - [L]
+RewriteRule ^administration/index\.php$ - [L]
+RewriteRule ^administration/login\.php$ - [L]
+RewriteRule ^administration/set-password\.php$ - [L]
+
+# administration/api
+RewriteRule ^administration/api/update_status\.php$ - [L]
+RewriteRule ^administration/api/vault_handler\.php$ - [L]
+
+# administration/api/attendance
+RewriteRule ^administration/api/attendance/admin_register\.php$ - [L]
+RewriteRule ^administration/api/attendance/clock_in\.php$ - [L]
+RewriteRule ^administration/api/attendance/clock_out\.php$ - [L]
+RewriteRule ^administration/api/attendance/status\.php$ - [L]
+RewriteRule ^administration/api/attendance/_test_clockin\.php$ - [L]
+
+# administration/api/auth
+RewriteRule ^administration/api/auth/create_admin\.php$ - [L]
+RewriteRule ^administration/api/auth/login\.php$ - [L]
+RewriteRule ^administration/api/auth/logout\.php$ - [L]
+RewriteRule ^administration/api/auth/request_password_link\.php$ - [L]
+RewriteRule ^administration/api/auth/set_password\.php$ - [L]
+
+# administration/api/clients
+RewriteRule ^administration/api/clients/create\.php$ - [L]
+RewriteRule ^administration/api/clients/documents\.php$ - [L]
+RewriteRule ^administration/api/clients/list\.php$ - [L]
+
+# administration/api/contact_enquiries
+RewriteRule ^administration/api/contact_enquiries/list\.php$ - [L]
+RewriteRule ^administration/api/contact_enquiries/read\.php$ - [L]
+RewriteRule ^administration/api/contact_enquiries/update\.php$ - [L]
+
+# administration/api/cost-tracking & costing
+RewriteRule ^administration/api/cost-tracking/cost-tracking-api\.php$ - [L]
+RewriteRule ^administration/api/costing/get-approved\.php$ - [L]
+RewriteRule ^administration/api/costing/get-suggestions\.php$ - [L]
+RewriteRule ^administration/api/costing/get\.php$ - [L]
+RewriteRule ^administration/api/costing/list\.php$ - [L]
+RewriteRule ^administration/api/costing/next_ref\.php$ - [L]
+RewriteRule ^administration/api/costing/ops-file-details\.php$ - [L]
+RewriteRule ^administration/api/costing/ops-files\.php$ - [L]
+RewriteRule ^administration/api/costing/save\.php$ - [L]
+RewriteRule ^administration/api/costing/transition\.php$ - [L]
+RewriteRule ^administration/api/costing/validators\.php$ - [L]
+RewriteRule ^administration/api/costing/_util\.php$ - [L]
+
+# administration/api/employees
+RewriteRule ^administration/api/employees/list\.php$ - [L]
+RewriteRule ^administration/api/employees/pending_users\.php$ - [L]
+RewriteRule ^administration/api/employees/provision_pending_update\.php$ - [L]
+RewriteRule ^administration/api/employees/save\.php$ - [L]
+
+# administration/api/final-invoice
+RewriteRule ^administration/api/final-invoice/final-invoice\.php$ - [L]
+
+# administration/api/finance
+RewriteRule ^administration/api/finance/costings/get\.php$ - [L]
+RewriteRule ^administration/api/finance/costings/next_ref\.php$ - [L]
+RewriteRule ^administration/api/finance/costings/save\.php$ - [L]
+RewriteRule ^administration/api/finance/costings/transition\.php$ - [L]
+RewriteRule ^administration/api/finance/financial_dictionary/search\.php$ - [L]
+
+# financial-dictionary variants
+RewriteRule ^administration/api/financial-dictionary/search\.php$ - [L]
+RewriteRule ^administration/api/financial_dictionary/list\.php$ - [L]
+RewriteRule ^administration/api/financial_dictionary/save\.php$ - [L]
+
+# administration/api/hr
+RewriteRule ^administration/api/hr/validators/list\.php$ - [L]
+
+# login handler
+RewriteRule ^administration/api/login-handler/login_handler\.php$ - [L]
+
+# administration/api/marginpricing
+RewriteRule ^administration/api/marginpricing/approve\.php$ - [L]
+RewriteRule ^administration/api/marginpricing/create\.php$ - [L]
+RewriteRule ^administration/api/marginpricing/events\.php$ - [L]
+RewriteRule ^administration/api/marginpricing/financial-dictionary\.php$ - [L]
+RewriteRule ^administration/api/marginpricing/get-approved-costings\.php$ - [L]
+RewriteRule ^administration/api/marginpricing/get-costing-package\.php$ - [L]
+RewriteRule ^administration/api/marginpricing/get-costing-ssdc\.php$ - [L]
+RewriteRule ^administration/api/marginpricing/get\.php$ - [L]
+RewriteRule ^administration/api/marginpricing/link-costing\.php$ - [L]
+RewriteRule ^administration/api/marginpricing/list-approved\.php$ - [L]
+RewriteRule ^administration/api/marginpricing/list\.php$ - [L]
+RewriteRule ^administration/api/marginpricing/quote\.php$ - [L]
+RewriteRule ^administration/api/marginpricing/reject\.php$ - [L]
+RewriteRule ^administration/api/marginpricing/save\.php$ - [L]
+RewriteRule ^administration/api/marginpricing/_util\.php$ - [L]
+
+# administration/api/marginpricing-old
+RewriteRule ^administration/api/marginpricing-old/approve\.php$ - [L]
+RewriteRule ^administration/api/marginpricing-old/approved_costings\.php$ - [L]
+RewriteRule ^administration/api/marginpricing-old/create\.php$ - [L]
+RewriteRule ^administration/api/marginpricing-old/get\.php$ - [L]
+RewriteRule ^administration/api/marginpricing-old/link_costing\.php$ - [L]
+RewriteRule ^administration/api/marginpricing-old/quote_downloaded\.php$ - [L]
+RewriteRule ^administration/api/marginpricing-old/reject\.php$ - [L]
+RewriteRule ^administration/api/marginpricing-old/save\.php$ - [L]
+RewriteRule ^administration/api/marginpricing-old/submit\.php$ - [L]
+RewriteRule ^administration/api/marginpricing-old/unlock\.php$ - [L]
+
+# administration/api/margin_pricingold and variants
+RewriteRule ^administration/api/margin_pricingold/get-costing-bundle\.php$ - [L]
+RewriteRule ^administration/api/margin_pricingold/list-approved-costings\.php$ - [L]
+RewriteRule ^administration/api/margin_pricingold/simulation-approve\.php$ - [L]
+RewriteRule ^administration/api/margin_pricingold/simulation-get\.php$ - [L]
+RewriteRule ^administration/api/margin_pricingold/simulation-reject\.php$ - [L]
+RewriteRule ^administration/api/margin_pricingold/simulation-save-draft\.php$ - [L]
+RewriteRule ^administration/api/margin_pricingold/simulation-submit\.php$ - [L]
+RewriteRule ^administration/api/margin_pricingold/simulation-unlock\.php$ - [L]
+RewriteRule ^administration/api/margin_pricingold/simulations-list\.php$ - [L]
+
+# administration/api/marketing_campaign
+RewriteRule ^administration/api/marketing_campaign/list\.php$ - [L]
+RewriteRule ^administration/api/marketing_campaign/save\.php$ - [L]
+
+# administration/api/ocr
+RewriteRule ^administration/api/ocr/files\.php$ - [L]
+RewriteRule ^administration/api/ocr/file_context\.php$ - [L]
+RewriteRule ^administration/api/ocr/get\.php$ - [L]
+RewriteRule ^administration/api/ocr/list\.php$ - [L]
+RewriteRule ^administration/api/ocr/reject\.php$ - [L]
+RewriteRule ^administration/api/ocr/save_draft\.php$ - [L]
+RewriteRule ^administration/api/ocr/submit\.php$ - [L]
+RewriteRule ^administration/api/ocr/validate\.php$ - [L]
+
+# administration/api/operation/transit_order
+RewriteRule ^administration/api/operation/transit_order/get_file\.php$ - [L]
+RewriteRule ^administration/api/operation/transit_order/search_files\.php$ - [L]
+
+# administration/api/operations/files
+RewriteRule ^administration/api/operations/files/get_ssdc\.php$ - [L]
+RewriteRule ^administration/api/operations/files/list_for_costing\.php$ - [L]
+
+# operations_files
+RewriteRule ^administration/api/operations_files/get\.php$ - [L]
+RewriteRule ^administration/api/operations_files/list-ops\.php$ - [L]
+RewriteRule ^administration/api/operations_files/list\.php$ - [L]
+RewriteRule ^administration/api/operations_files/list_docs\.php$ - [L]
+RewriteRule ^administration/api/operations_files/save\.php$ - [L]
+RewriteRule ^administration/api/operations_files/upload\.php$ - [L]
+RewriteRule ^administration/api/operations_files/view_doc\.php$ - [L]
+
+# operations_milestones
+RewriteRule ^administration/api/operations_milestones/get\.php$ - [L]
+RewriteRule ^administration/api/operations_milestones/kpis\.php$ - [L]
+RewriteRule ^administration/api/operations_milestones/list\.php$ - [L]
+RewriteRule ^administration/api/operations_milestones/save_milestone\.php$ - [L]
+
+# partnership_requests
+RewriteRule ^administration/api/partnership_requests/list\.php$ - [L]
+RewriteRule ^administration/api/partnership_requests/read\.php$ - [L]
+RewriteRule ^administration/api/partnership_requests/update\.php$ - [L]
+
+# payroll
+RewriteRule ^administration/api/payroll/export\.php$ - [L]
+
+# proforma invoice
+RewriteRule ^administration/api/proforma-invoice/proforma-api\.php$ - [L]
+RewriteRule ^administration/api/proforma-invoice/proforma-print-api\.php$ - [L]
+
+# quote_requests
+RewriteRule ^administration/api/quote_requests/convert\.php$ - [L]
+RewriteRule ^administration/api/quote_requests/get-opportunity\.php$ - [L]
+RewriteRule ^administration/api/quote_requests/get\.php$ - [L]
+RewriteRule ^administration/api/quote_requests/list\.php$ - [L]
+RewriteRule ^administration/api/quote_requests/next_public_ref\.php$ - [L]
+RewriteRule ^administration/api/quote_requests/save\.php$ - [L]
+RewriteRule ^administration/api/quote_requests/update_status\.php$ - [L]
+
+# receivables-ledger
+RewriteRule ^administration/api/receivables-ledger/smart-receivables\.php$ - [L]
+
+# sales_pipeline
+RewriteRule ^administration/api/sales_pipeline/create\.php$ - [L]
+RewriteRule ^administration/api/sales_pipeline/get\.php$ - [L]
+RewriteRule ^administration/api/sales_pipeline/kpis\.php$ - [L]
+RewriteRule ^administration/api/sales_pipeline/list\.php$ - [L]
+RewriteRule ^administration/api/sales_pipeline/update\.php$ - [L]
+RewriteRule ^administration/api/sales_pipeline/_common\.php$ - [L]
+
+# security audit/session lists
+RewriteRule ^administration/api/security/audit_list\.php$ - [L]
+RewriteRule ^administration/api/security/session_list\.php$ - [L]
+
+# suppliers
+RewriteRule ^administration/api/suppliers/doc_add\.php$ - [L]
+RewriteRule ^administration/api/suppliers/get\.php$ - [L]
+RewriteRule ^administration/api/suppliers/list\.php$ - [L]
+RewriteRule ^administration/api/suppliers/save\.php$ - [L]
+
+# vault
+RewriteRule ^administration/api/vault/docs_list\.php$ - [L]
+RewriteRule ^administration/api/vault/ops_files\.php$ - [L]
+RewriteRule ^administration/api/vault/upload\.php$ - [L]
+RewriteRule ^administration/api/vault/verify\.php$ - [L]
+
+# administration config/includes
+RewriteRule ^administration/config/db\.php$ - [L]
+RewriteRule ^administration/includes/auth_guard\.php$ - [L]
+RewriteRule ^administration/includes/dept_context\.php$ - [L]
+RewriteRule ^administration/includes/init\.php$ - [L]
+RewriteRule ^administration/includes/MilestoneCalculator\.php$ - [L]
+RewriteRule ^administration/includes/role_guard\.php$ - [L]
+
+# administration views and admin view files
+RewriteRule ^administration/view/dashboard\.php$ - [L]
+RewriteRule ^administration/view/admin/approved_costings\.php$ - [L]
+RewriteRule ^administration/view/admin/attendance-logs\.php$ - [L]
+RewriteRule ^administration/view/admin/cash-request\.php$ - [L]
+RewriteRule ^administration/view/admin/client-master-registry\.php$ - [L]
+RewriteRule ^administration/view/admin/contact-us-intake\.php$ - [L]
+RewriteRule ^administration/view/admin/cost-tracking\.php$ - [L]
+RewriteRule ^administration/view/admin/costing-module\.php$ - [L]
+RewriteRule ^administration/view/admin/debt-management\.php$ - [L]
+RewriteRule ^administration/view/admin/delivery-note\.php$ - [L]
+RewriteRule ^administration/view/admin/documents-vault\.php$ - [L]
+RewriteRule ^administration/view/admin/employee-master\.php$ - [L]
+RewriteRule ^administration/view/admin/extra-charges-simulator\.php$ - [L]
+RewriteRule ^administration/view/admin/final-invoice\.php$ - [L]
+RewriteRule ^administration/view/admin/financial-dictionary\.php$ - [L]
+RewriteRule ^administration/view/admin/iam-security\.php$ - [L]
+RewriteRule ^administration/view/admin/index\.php$ - [L]
+RewriteRule ^administration/view/admin/margin-simulator-billing\.php$ - [L]
+RewriteRule ^administration/view/admin/market-campaign-registration\.php$ - [L]
+RewriteRule ^administration/view/admin/operational-cost-reconciliation\.php$ - [L]
+RewriteRule ^administration/view/admin/operational-milestone-tracking\.php$ - [L]
+RewriteRule ^administration/view/admin/operations-registry\.php$ - [L]
+RewriteRule ^administration/view/admin/opportunity-cost-reconciliation\.php$ - [L]
+RewriteRule ^administration/view/admin/partnership-portal-intake\.php$ - [L]
+RewriteRule ^administration/view/admin/payroll-management\.php$ - [L]
+RewriteRule ^administration/view/admin/proforma-invoice-portal\.php$ - [L]
+RewriteRule ^administration/view/admin/purchase-order\.php$ - [L]
+RewriteRule ^administration/view/admin/sales-pipelining\.php$ - [L]
+RewriteRule ^administration/view/admin/smart-quote-intake\.php$ - [L]
+RewriteRule ^administration/view/admin/smart-receivables-ledger\.php$ - [L]
+RewriteRule ^administration/view/admin/supplier-master-registry\.php$ - [L]
+RewriteRule ^administration/view/admin/test\.php$ - [L]
+RewriteRule ^administration/view/admin/transit-order\.php$ - [L]
+RewriteRule ^administration/view/admin/user-role-management\.php$ - [L]
+RewriteRule ^administration/view/admin/working-capital-recovery\.php$ - [L]
+
+# finance views (extensionless mapping below)
+RewriteRule ^administration/view/finance/attendance-logs$ administration/view/finance/attendance-logs.php [L]
+RewriteRule ^administration/view/finance/cash-request$ administration/view/finance/cash-request.php [L]
+RewriteRule ^administration/view/finance/client-master-registry$ administration/view/finance/client-master-registry.php [L]
+RewriteRule ^administration/view/finance/cost-tracking$ administration/view/finance/cost-tracking.php [L]
+RewriteRule ^administration/view/finance/costing-module$ administration/view/finance/costing-module.php [L]
+RewriteRule ^administration/view/finance/documents-vault$ administration/view/finance/documents-vault.php [L]
+RewriteRule ^administration/view/finance/employee-master$ administration/view/finance/employee-master.php [L]
+RewriteRule ^administration/view/finance/extra-charges-simulator$ administration/view/finance/extra-charges-simulator.php [L]
+RewriteRule ^administration/view/finance/final-invoice$ administration/view/finance/final-invoice.php [L]
+RewriteRule ^administration/view/finance/financial-dictionary\ copy$ administration/view/finance/financial-dictionary\ copy.php [L]
+RewriteRule ^administration/view/finance/financial-dictionary$ administration/view/finance/financial-dictionary.php [L]
+RewriteRule ^administration/view/finance/index$ administration/view/finance/index.php [L]
+RewriteRule ^administration/view/finance/margin-simulator-billing$ administration/view/finance/margin-simulator-billing.php [L]
+RewriteRule ^administration/view/finance/operational-cost-reconciliation$ administration/view/finance/operational-cost-reconciliation.php [L]
+RewriteRule ^administration/view/finance/operations-registry$ administration/view/finance/operations-registry.php [L]
+RewriteRule ^administration/view/finance/partnership-portal-intake$ administration/view/finance/partnership-portal-intake.php [L]
+RewriteRule ^administration/view/finance/payroll-management$ administration/view/finance/payroll-management.php [L]
+RewriteRule ^administration/view/finance/performa-invoice-portal\ \(2\)$ administration/view/finance/performa-invoice-portal\ \(2\).php [L]
+RewriteRule ^administration/view/finance/purchase-order$ administration/view/finance/purchase-order.php [L]
+RewriteRule ^administration/view/finance/smart-receivables-ledger$ administration/view/finance/smart-receivables-ledger.php [L]
+RewriteRule ^administration/view/finance/supplier-master-registry$ administration/view/finance/supplier-master-registry.php [L]
+
+# management views (extensionless mapping below)
+RewriteRule ^administration/view/management/attendance-logs$ administration/view/management/attendance-logs.php [L]
+RewriteRule ^administration/view/management/cash-request\ copy\ 2$ administration/view/management/cash-request\ copy\ 2.php [L]
+RewriteRule ^administration/view/management/cash-request\ copy$ administration/view/management/cash-request\ copy.php [L]
+RewriteRule ^administration/view/management/cash-request$ administration/view/management/cash-request.php [L]
+RewriteRule ^administration/view/management/client-master-registry$ administration/view/management/client-master-registry.php [L]
+RewriteRule ^administration/view/management/contact-us-intake$ administration/view/management/contact-us-intake.php [L]
+RewriteRule ^administration/view/management/cost-tracking$ administration/view/management/cost-tracking.php [L]
+RewriteRule ^administration/view/management/costing-module$ administration/view/management/costing-module.php [L]
+RewriteRule ^administration/view/management/debt-management$ administration/view/management/debt-management.php [L]
+RewriteRule ^administration/view/management/delivery-note$ administration/view/management/delivery-note.php [L]
+RewriteRule ^administration/view/management/documents-vault$ administration/view/management/documents-vault.php [L]
+RewriteRule ^administration/view/management/employee-master$ administration/view/management/employee-master.php [L]
+RewriteRule ^administration/view/management/extra-charges-simulator$ administration/view/management/extra-charges-simulator.php [L]
+RewriteRule ^administration/view/management/final-invoice$ administration/view/management/final-invoice.php [L]
+RewriteRule ^administration/view/management/financial-dictionary$ administration/view/management/financial-dictionary.php [L]
+RewriteRule ^administration/view/management/index$ administration/view/management/index.php [L]
+RewriteRule ^administration/view/management/margin-simulator-billing$ administration/view/management/margin-simulator-billing.php [L]
+RewriteRule ^administration/view/management/market-campaign-registration$ administration/view/management/market-campaign-registration.php [L]
+RewriteRule ^administration/view/management/operational-milestone-tracking$ administration/view/management/operational-milestone-tracking.php [L]
+RewriteRule ^administration/view/management/operations-registry$ administration/view/management/operations-registry.php [L]
+RewriteRule ^administration/view/management/opportunity-cost-reconciliation$ administration/view/management/opportunity-cost-reconciliation.php [L]
+RewriteRule ^administration/view/management/partnership-portal-intake$ administration/view/management/partnership-portal-intake.php [L]
+RewriteRule ^administration/view/management/payroll-management$ administration/view/management/payroll-management.php [L]
+RewriteRule ^administration/view/management/performa-invoice-portal\ \(2\)$ administration/view/management/performa-invoice-portal\ \(2\).php [L]
+RewriteRule ^administration/view/management/purchase-order$ administration/view/management/purchase-order.php [L]
+RewriteRule ^administration/view/management/sales-pipelining$ administration/view/management/sales-pipelining.php [L]
+RewriteRule ^administration/view/management/smart-quote-intake$ administration/view/management/smart-quote-intake.php [L]
+RewriteRule ^administration/view/management/smart-receivables-ledger$ administration/view/management/smart-receivables-ledger.php [L]
+RewriteRule ^administration/view/management/supplier-master-registry$ administration/view/management/supplier-master-registry.php [L]
+RewriteRule ^administration/view/management/transit-order$ administration/view/management/transit-order.php [L]
+RewriteRule ^administration/view/management/user-role-management$ administration/view/management/user-role-management.php [L]
+
+# operations views (extensionless mapping below)
+RewriteRule ^administration/view/operations/cash-request$ administration/view/operations/cash-request.php [L]
+RewriteRule ^administration/view/operations/client-master-registry$ administration/view/operations/client-master-registry.php [L]
+RewriteRule ^administration/view/operations/cost-tracking$ administration/view/operations/cost-tracking.php [L]
+RewriteRule ^administration/view/operations/costing-module$ administration/view/operations/costing-module.php [L]
+RewriteRule ^administration/view/operations/delivery-note$ administration/view/operations/delivery-note.php [L]
+RewriteRule ^administration/view/operations/documents-vault$ administration/view/operations/documents-vault.php [L]
+RewriteRule ^administration/view/operations/extra-charges-simulator$ administration/view/operations/extra-charges-simulator.php [L]
+RewriteRule ^administration/view/operations/financial-dictionary$ administration/view/operations/financial-dictionary.php [L]
+RewriteRule ^administration/view/operations/index$ administration/view/operations/index.php [L]
+RewriteRule ^administration/view/operations/operational-cost-reconciliation$ administration/view/operations/operational-cost-reconciliation.php [L]
+RewriteRule ^administration/view/operations/operational-milestone-tracking$ administration/view/operations/operational-milestone-tracking.php [L]
+RewriteRule ^administration/view/operations/operations-registry$ administration/view/operations/operations-registry.php [L]
+RewriteRule ^administration/view/operations/supplier-master-registry$ administration/view/operations/supplier-master-registry.php [L]
+RewriteRule ^administration/view/operations/transit-order$ administration/view/operations/transit-order.php [L]
+
+# sales views (extensionless mapping below)
+RewriteRule ^administration/view/sales/cash-request$ administration/view/sales/cash-request.php [L]
+RewriteRule ^administration/view/sales/client-master-registry$ administration/view/sales/client-master-registry.php [L]
+RewriteRule ^administration/view/sales/contact-us-intake$ administration/view/sales/contact-us-intake.php [L]
+RewriteRule ^administration/view/sales/delivery-note$ administration/view/sales/delivery-note.php [L]
+RewriteRule ^administration/view/sales/documents-vault$ administration/view/sales/documents-vault.php [L]
+RewriteRule ^administration/view/sales/extra-charges-simulator$ administration/view/sales/extra-charges-simulator.php [L]
+RewriteRule ^administration/view/sales/financial-dictionary$ administration/view/sales/financial-dictionary.php [L]
+RewriteRule ^administration/view/sales/index$ administration/view/sales/index.php [L]
+RewriteRule ^administration/view/sales/margin-simulator-billing$ administration/view/sales/margin-simulator-billing.php [L]
+RewriteRule ^administration/view/sales/market-campaign-registration$ administration/view/sales/market-campaign-registration.php [L]
+RewriteRule ^administration/view/sales/operational-milestone-tracking$ administration/view/sales/operational-milestone-tracking.php [L]
+RewriteRule ^administration/view/sales/operations-registry$ administration/view/sales/operations-registry.php [L]
+RewriteRule ^administration/view/sales/partnership-portal-intake$ administration/view/sales/partnership-portal-intake.php [L]
+RewriteRule ^administration/view/sales/sales-pipelining$ administration/view/sales/sales-pipelining.php [L]
+RewriteRule ^administration/view/sales/smart-quote-intake$ administration/view/sales/smart-quote-intake.php [L]
+RewriteRule ^administration/view/sales/smart-receivables-ledger$ administration/view/sales/smart-receivables-ledger.php [L]
+RewriteRule ^administration/view/sales/supplier-master-registry$ administration/view/sales/supplier-master-registry.php [L]
+
+
+RewriteRule ^.*\.php$ - [F,L]
+
+
+
+RewriteRule ^about$ about.php [L]
+RewriteRule ^air-freight$ air-freight.php [L]
+RewriteRule ^index$ index.php [L]
+RewriteRule ^kaizen-article$ kaizen-article.php [L]
+RewriteRule ^kaizen$ kaizen.php [L]
+RewriteRule ^land-freight$ land-freight.php [L]
+RewriteRule ^portfolio-case$ portfolio-case.php [L]
+RewriteRule ^portfolio$ portfolio.php [L]
+RewriteRule ^sea-freight$ sea-freight.php [L]
+RewriteRule ^services$ services.php [L]
+RewriteRule ^smart-quote$ smart-quote.php [L]
+RewriteRule ^smart-track$ smart-track.php [L]
+RewriteRule ^smart2$ smart2.php [L]
+
+# Root API & config extensionless
+RewriteRule ^api/create_public$ api/create_public.php [L]
+RewriteRule ^api/config/db$ api/config/db.php [L]
+RewriteRule ^api/contact/submit_contact$ api/contact/submit_contact.php [L]
+RewriteRule ^api/partner/submit_partnership$ api/partner/submit_partnership.php [L]
+RewriteRule ^api/public/contact-enquiry$ api/public/contact-enquiry.php [L]
+RewriteRule ^api/public/quote-request$ api/public/quote-request.php [L]
+RewriteRule ^api/public_track/get$ api/public_track/get.php [L]
+RewriteRule ^api/public_track/MilestoneCalculator$ api/public_track/MilestoneCalculator.php [L]
+RewriteRule ^config/constants$ config/constants.php [L]
+
+# Partials (optional)
+RewriteRule ^partials/footer$ partials/footer.php [L]
+RewriteRule ^partials/header$ partials/header.php [L]
+
+# smartls extensionless (if present)
+RewriteRule ^smartls/about$ smartls/about.php [L]
+RewriteRule ^smartls/air-freight$ smartls/air-freight.php [L]
+RewriteRule ^smartls/index$ smartls/index.php [L]
+RewriteRule ^smartls/kaizen-article$ smartls/kaizen-article.php [L]
+RewriteRule ^smartls/kaizen$ smartls/kaizen.php [L]
+RewriteRule ^smartls/land-freight$ smartls/land-freight.php [L]
+RewriteRule ^smartls/portfolio-case$ smartls/portfolio-case.php [L]
+RewriteRule ^smartls/portfolio$ smartls/portfolio.php [L]
+RewriteRule ^smartls/sea-freight$ smartls/sea-freight.php [L]
+RewriteRule ^smartls/services$ smartls/services.php [L]
+RewriteRule ^smartls/smart-quote$ smartls/smart-quote.php [L]
+RewriteRule ^smartls/smart-track$ smartls/smart-track.php [L]
+RewriteRule ^smartls/smart2$ smartls/smart2.php [L]
+RewriteRule ^smartls/partials/footer$ smartls/partials/footer.php [L]
+RewriteRule ^smartls/partials/header$ smartls/partials/header.php [L]
+
+# administration top-level extensionless
+RewriteRule ^administration/activate$ administration/activate.php [L]
+RewriteRule ^administration/add-admin$ administration/add-admin.php [L]
+RewriteRule ^administration/forgot-password$ administration/forgot-password.php [L]
+RewriteRule ^administration/index$ administration/index.php [L]
+RewriteRule ^administration/login$ administration/login.php [L]
+RewriteRule ^administration/set-password$ administration/set-password.php [L]
+
+# (Then add the rest of the administration/api and view extensionless mappings exactly like:
+# RewriteRule ^administration/api/clients/list$ administration/api/clients/list.php [L]
+# RewriteRule ^administration/view/admin/index$ administration/view/admin/index.php [L]
+# ...repeat for each whitelisted path...)
+# -----------------------------------------------------------------
+# End of file
+# -----------------------------------------------------------------
